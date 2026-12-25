@@ -45,7 +45,7 @@
 
     <!-- Header & Live Totals -->
     <text class="header-title" x="65" y="36">📊 Repository Traffic Insights (Last 30 Days)</text>
-    <text class="header-sub" x="65" y="56">Hover over any day for details • Total Views: 7 • Total Clones: 668</text>
+    <text class="header-sub" x="65" y="56">Hover over any day for details • Total Views: 5 • Total Clones: 679</text>
 
     <!-- Legends -->
     <circle cx="675" cy="34" r="5" fill="#58a6ff" />
@@ -55,50 +55,24 @@
     <text class="legend-text" x="781" y="38">Clones</text>
 
     <!-- Grid lines -->
-    <line class="grid-line" x1="65" y1="345.0" x2="855" y2="345.0" /><line class="grid-line" x1="65" y1="279.8" x2="855" y2="279.8" /><line class="grid-line" x1="65" y1="214.5" x2="855" y2="214.5" /><line class="grid-line" x1="65" y1="149.3" x2="855" y2="149.3" /><line class="grid-line" x1="65" y1="80.0" x2="855" y2="80.0" />
+    <line class="grid-line" x1="65" y1="345.0" x2="855" y2="345.0" /><line class="grid-line" x1="65" y1="280.6" x2="855" y2="280.6" /><line class="grid-line" x1="65" y1="212.5" x2="855" y2="212.5" /><line class="grid-line" x1="65" y1="148.1" x2="855" y2="148.1" /><line class="grid-line" x1="65" y1="80.0" x2="855" y2="80.0" />
 
     <!-- Axis Labels -->
-    <text class="axis-text" x="53" y="349.0" text-anchor="end">0</text><text class="axis-text" x="53" y="283.8" text-anchor="end">16</text><text class="axis-text" x="53" y="218.5" text-anchor="end">32</text><text class="axis-text" x="53" y="153.3" text-anchor="end">48</text><text class="axis-text" x="53" y="84.0" text-anchor="end">65</text>
-    <text class="axis-text" x="65.0" y="367" text-anchor="middle">11-23</text><text class="axis-text" x="146.7" y="367" text-anchor="middle">11-26</text><text class="axis-text" x="228.4" y="367" text-anchor="middle">11-29</text><text class="axis-text" x="310.2" y="367" text-anchor="middle">12-02</text><text class="axis-text" x="391.9" y="367" text-anchor="middle">12-05</text><text class="axis-text" x="473.6" y="367" text-anchor="middle">12-08</text><text class="axis-text" x="555.3" y="367" text-anchor="middle">12-11</text><text class="axis-text" x="637.1" y="367" text-anchor="middle">12-14</text><text class="axis-text" x="718.8" y="367" text-anchor="middle">12-17</text><text class="axis-text" x="800.5" y="367" text-anchor="middle">12-20</text><text class="axis-text" x="855.0" y="367" text-anchor="middle">12-22</text>
+    <text class="axis-text" x="53" y="349.0" text-anchor="end">0</text><text class="axis-text" x="53" y="284.6" text-anchor="end">17</text><text class="axis-text" x="53" y="216.5" text-anchor="end">35</text><text class="axis-text" x="53" y="152.1" text-anchor="end">52</text><text class="axis-text" x="53" y="84.0" text-anchor="end">70</text>
+    <text class="axis-text" x="65.0" y="367" text-anchor="middle">11-25</text><text class="axis-text" x="146.7" y="367" text-anchor="middle">11-28</text><text class="axis-text" x="228.4" y="367" text-anchor="middle">12-01</text><text class="axis-text" x="310.2" y="367" text-anchor="middle">12-04</text><text class="axis-text" x="391.9" y="367" text-anchor="middle">12-07</text><text class="axis-text" x="473.6" y="367" text-anchor="middle">12-10</text><text class="axis-text" x="555.3" y="367" text-anchor="middle">12-13</text><text class="axis-text" x="637.1" y="367" text-anchor="middle">12-16</text><text class="axis-text" x="718.8" y="367" text-anchor="middle">12-19</text><text class="axis-text" x="800.5" y="367" text-anchor="middle">12-22</text><text class="axis-text" x="855.0" y="367" text-anchor="middle">12-24</text>
 
     <!-- Views Area & Line -->
-    <path class="area-views" d="M 65.0 340.9 L 92.2 340.9 L 119.5 336.8 L 146.7 345.0 L 174.0 345.0 L 201.2 345.0 L 228.4 345.0 L 255.7 345.0 L 282.9 345.0 L 310.2 345.0 L 337.4 345.0 L 364.7 345.0 L 391.9 345.0 L 419.1 345.0 L 446.4 345.0 L 473.6 345.0 L 500.9 345.0 L 528.1 345.0 L 555.3 345.0 L 582.6 345.0 L 609.8 340.9 L 637.1 345.0 L 664.3 345.0 L 691.6 336.8 L 718.8 345.0 L 746.0 345.0 L 773.3 345.0 L 800.5 345.0 L 827.8 345.0 L 855.0 345.0 L 855.0 345 L 65.0 345 Z" />
-    <path class="line-views" d="M 65.0 340.9 L 92.2 340.9 L 119.5 336.8 L 146.7 345.0 L 174.0 345.0 L 201.2 345.0 L 228.4 345.0 L 255.7 345.0 L 282.9 345.0 L 310.2 345.0 L 337.4 345.0 L 364.7 345.0 L 391.9 345.0 L 419.1 345.0 L 446.4 345.0 L 473.6 345.0 L 500.9 345.0 L 528.1 345.0 L 555.3 345.0 L 582.6 345.0 L 609.8 340.9 L 637.1 345.0 L 664.3 345.0 L 691.6 336.8 L 718.8 345.0 L 746.0 345.0 L 773.3 345.0 L 800.5 345.0 L 827.8 345.0 L 855.0 345.0" />
+    <path class="area-views" d="M 65.0 337.4 L 92.2 345.0 L 119.5 345.0 L 146.7 345.0 L 174.0 345.0 L 201.2 345.0 L 228.4 345.0 L 255.7 345.0 L 282.9 345.0 L 310.2 345.0 L 337.4 345.0 L 364.7 345.0 L 391.9 345.0 L 419.1 345.0 L 446.4 345.0 L 473.6 345.0 L 500.9 345.0 L 528.1 345.0 L 555.3 341.2 L 582.6 345.0 L 609.8 345.0 L 637.1 337.4 L 664.3 345.0 L 691.6 345.0 L 718.8 345.0 L 746.0 345.0 L 773.3 345.0 L 800.5 345.0 L 827.8 345.0 L 855.0 345.0 L 855.0 345 L 65.0 345 Z" />
+    <path class="line-views" d="M 65.0 337.4 L 92.2 345.0 L 119.5 345.0 L 146.7 345.0 L 174.0 345.0 L 201.2 345.0 L 228.4 345.0 L 255.7 345.0 L 282.9 345.0 L 310.2 345.0 L 337.4 345.0 L 364.7 345.0 L 391.9 345.0 L 419.1 345.0 L 446.4 345.0 L 473.6 345.0 L 500.9 345.0 L 528.1 345.0 L 555.3 341.2 L 582.6 345.0 L 609.8 345.0 L 637.1 337.4 L 664.3 345.0 L 691.6 345.0 L 718.8 345.0 L 746.0 345.0 L 773.3 345.0 L 800.5 345.0 L 827.8 345.0 L 855.0 345.0" />
 
     <!-- Interactive Data Points & Tooltips -->
     
         <g class="data-group">
             <rect class="hitbox" x="51.4" y="80" width="27.2" height="265" />
             <line class="guideline" x1="65.0" y1="80" x2="65.0" y2="345" />
-            <rect class="bar-clones" x="59.0" y="202.3" width="12" height="142.7" rx="3" />
-            <circle class="dot-views" cx="65.0" cy="340.9" r="4.5" />
-            <g class="tooltip" transform="translate(15.0, 122.3)">
-                <rect class="tt-bg" width="150" height="68" rx="6" />
-                <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-23</text>
-                <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">1</tspan> (1 uniq)</text>
-                <text class="tt-clones" x="14" y="55">■ Clones: <tspan class="tt-val">35</tspan> (15 uniq)</text>
-            </g>
-        </g>
-        
-        <g class="data-group">
-            <rect class="hitbox" x="78.6" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="92.2" y1="80" x2="92.2" y2="345" />
-            <rect class="bar-clones" x="86.2" y="263.5" width="12" height="81.5" rx="3" />
-            <circle class="dot-views" cx="92.2" cy="340.9" r="4.5" />
-            <g class="tooltip" transform="translate(17.2, 183.5)">
-                <rect class="tt-bg" width="150" height="68" rx="6" />
-                <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-24</text>
-                <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">1</tspan> (1 uniq)</text>
-                <text class="tt-clones" x="14" y="55">■ Clones: <tspan class="tt-val">20</tspan> (7 uniq)</text>
-            </g>
-        </g>
-        
-        <g class="data-group">
-            <rect class="hitbox" x="105.9" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="119.5" y1="80" x2="119.5" y2="345" />
-            <rect class="bar-clones" x="113.5" y="259.4" width="12" height="85.6" rx="3" />
-            <circle class="dot-views" cx="119.5" cy="336.8" r="4.5" />
-            <g class="tooltip" transform="translate(44.5, 179.4)">
+            <rect class="bar-clones" x="59.0" y="265.5" width="12" height="79.5" rx="3" />
+            <circle class="dot-views" cx="65.0" cy="337.4" r="4.5" />
+            <g class="tooltip" transform="translate(15.0, 185.5)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-25</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">2</tspan> (1 uniq)</text>
@@ -107,11 +81,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="133.1" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="146.7" y1="80" x2="146.7" y2="345" />
-            <rect class="bar-clones" x="140.7" y="259.4" width="12" height="85.6" rx="3" />
-            <circle class="dot-views" cx="146.7" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(71.7, 179.4)">
+            <rect class="hitbox" x="78.6" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="92.2" y1="80" x2="92.2" y2="345" />
+            <rect class="bar-clones" x="86.2" y="265.5" width="12" height="79.5" rx="3" />
+            <circle class="dot-views" cx="92.2" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(17.2, 185.5)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-26</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -120,11 +94,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="160.3" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="174.0" y1="80" x2="174.0" y2="345" />
-            <rect class="bar-clones" x="168.0" y="243.1" width="12" height="101.9" rx="3" />
-            <circle class="dot-views" cx="174.0" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(99.0, 163.1)">
+            <rect class="hitbox" x="105.9" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="119.5" y1="80" x2="119.5" y2="345" />
+            <rect class="bar-clones" x="113.5" y="250.4" width="12" height="94.6" rx="3" />
+            <circle class="dot-views" cx="119.5" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(44.5, 170.4)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-27</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -133,11 +107,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="187.6" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="201.2" y1="80" x2="201.2" y2="345" />
-            <rect class="bar-clones" x="195.2" y="251.2" width="12" height="93.8" rx="3" />
-            <circle class="dot-views" cx="201.2" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(126.2, 171.2)">
+            <rect class="hitbox" x="133.1" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="146.7" y1="80" x2="146.7" y2="345" />
+            <rect class="bar-clones" x="140.7" y="257.9" width="12" height="87.1" rx="3" />
+            <circle class="dot-views" cx="146.7" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(71.7, 177.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-28</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -146,11 +120,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="214.8" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="228.4" y1="80" x2="228.4" y2="345" />
-            <rect class="bar-clones" x="222.4" y="267.5" width="12" height="77.5" rx="3" />
-            <circle class="dot-views" cx="228.4" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(153.4, 187.5)">
+            <rect class="hitbox" x="160.3" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="174.0" y1="80" x2="174.0" y2="345" />
+            <rect class="bar-clones" x="168.0" y="273.1" width="12" height="71.9" rx="3" />
+            <circle class="dot-views" cx="174.0" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(99.0, 193.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-29</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -159,11 +133,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="242.1" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="255.7" y1="80" x2="255.7" y2="345" />
-            <rect class="bar-clones" x="249.7" y="251.2" width="12" height="93.8" rx="3" />
-            <circle class="dot-views" cx="255.7" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(180.7, 171.2)">
+            <rect class="hitbox" x="187.6" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="201.2" y1="80" x2="201.2" y2="345" />
+            <rect class="bar-clones" x="195.2" y="257.9" width="12" height="87.1" rx="3" />
+            <circle class="dot-views" cx="201.2" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(126.2, 177.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-11-30</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -172,11 +146,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="269.3" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="282.9" y1="80" x2="282.9" y2="345" />
-            <rect class="bar-clones" x="276.9" y="267.5" width="12" height="77.5" rx="3" />
-            <circle class="dot-views" cx="282.9" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(207.9, 187.5)">
+            <rect class="hitbox" x="214.8" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="228.4" y1="80" x2="228.4" y2="345" />
+            <rect class="bar-clones" x="222.4" y="273.1" width="12" height="71.9" rx="3" />
+            <circle class="dot-views" cx="228.4" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(153.4, 193.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-01</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -185,11 +159,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="296.6" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="310.2" y1="80" x2="310.2" y2="345" />
-            <rect class="bar-clones" x="304.2" y="304.2" width="12" height="40.8" rx="3" />
-            <circle class="dot-views" cx="310.2" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(235.2, 224.2)">
+            <rect class="hitbox" x="242.1" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="255.7" y1="80" x2="255.7" y2="345" />
+            <rect class="bar-clones" x="249.7" y="307.1" width="12" height="37.9" rx="3" />
+            <circle class="dot-views" cx="255.7" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(180.7, 227.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-02</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -198,11 +172,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="323.8" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="337.4" y1="80" x2="337.4" y2="345" />
-            <rect class="bar-clones" x="331.4" y="267.5" width="12" height="77.5" rx="3" />
-            <circle class="dot-views" cx="337.4" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(262.4, 187.5)">
+            <rect class="hitbox" x="269.3" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="282.9" y1="80" x2="282.9" y2="345" />
+            <rect class="bar-clones" x="276.9" y="273.1" width="12" height="71.9" rx="3" />
+            <circle class="dot-views" cx="282.9" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(207.9, 193.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-03</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -211,11 +185,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="351.0" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="364.7" y1="80" x2="364.7" y2="345" />
-            <rect class="bar-clones" x="358.7" y="324.6" width="12" height="20.4" rx="3" />
-            <circle class="dot-views" cx="364.7" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(289.7, 244.6)">
+            <rect class="hitbox" x="296.6" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="310.2" y1="80" x2="310.2" y2="345" />
+            <rect class="bar-clones" x="304.2" y="326.1" width="12" height="18.9" rx="3" />
+            <circle class="dot-views" cx="310.2" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(235.2, 246.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-04</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -224,11 +198,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="378.3" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="391.9" y1="80" x2="391.9" y2="345" />
-            <rect class="bar-clones" x="385.9" y="271.6" width="12" height="73.4" rx="3" />
-            <circle class="dot-views" cx="391.9" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(316.9, 191.6)">
+            <rect class="hitbox" x="323.8" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="337.4" y1="80" x2="337.4" y2="345" />
+            <rect class="bar-clones" x="331.4" y="276.9" width="12" height="68.1" rx="3" />
+            <circle class="dot-views" cx="337.4" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(262.4, 196.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-05</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -237,11 +211,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="405.5" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="419.1" y1="80" x2="419.1" y2="345" />
-            <rect class="bar-clones" x="413.1" y="308.3" width="12" height="36.7" rx="3" />
-            <circle class="dot-views" cx="419.1" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(344.1, 228.3)">
+            <rect class="hitbox" x="351.0" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="364.7" y1="80" x2="364.7" y2="345" />
+            <rect class="bar-clones" x="358.7" y="310.9" width="12" height="34.1" rx="3" />
+            <circle class="dot-views" cx="364.7" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(289.7, 230.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-06</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -250,11 +224,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="432.8" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="446.4" y1="80" x2="446.4" y2="345" />
-            <rect class="bar-clones" x="440.4" y="222.7" width="12" height="122.3" rx="3" />
-            <circle class="dot-views" cx="446.4" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(371.4, 142.7)">
+            <rect class="hitbox" x="378.3" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="391.9" y1="80" x2="391.9" y2="345" />
+            <rect class="bar-clones" x="385.9" y="231.4" width="12" height="113.6" rx="3" />
+            <circle class="dot-views" cx="391.9" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(316.9, 151.4)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-07</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -263,11 +237,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="460.0" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="473.6" y1="80" x2="473.6" y2="345" />
-            <rect class="bar-clones" x="467.6" y="296.1" width="12" height="48.9" rx="3" />
-            <circle class="dot-views" cx="473.6" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(398.6, 216.1)">
+            <rect class="hitbox" x="405.5" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="419.1" y1="80" x2="419.1" y2="345" />
+            <rect class="bar-clones" x="413.1" y="299.6" width="12" height="45.4" rx="3" />
+            <circle class="dot-views" cx="419.1" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(344.1, 219.6)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-08</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -276,11 +250,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="487.2" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="500.9" y1="80" x2="500.9" y2="345" />
-            <rect class="bar-clones" x="494.9" y="206.4" width="12" height="138.6" rx="3" />
-            <circle class="dot-views" cx="500.9" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(425.9, 126.4)">
+            <rect class="hitbox" x="432.8" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="446.4" y1="80" x2="446.4" y2="345" />
+            <rect class="bar-clones" x="440.4" y="216.3" width="12" height="128.7" rx="3" />
+            <circle class="dot-views" cx="446.4" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(371.4, 136.3)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-09</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -289,11 +263,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="514.5" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="528.1" y1="80" x2="528.1" y2="345" />
-            <rect class="bar-clones" x="522.1" y="324.6" width="12" height="20.4" rx="3" />
-            <circle class="dot-views" cx="528.1" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(453.1, 244.6)">
+            <rect class="hitbox" x="460.0" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="473.6" y1="80" x2="473.6" y2="345" />
+            <rect class="bar-clones" x="467.6" y="326.1" width="12" height="18.9" rx="3" />
+            <circle class="dot-views" cx="473.6" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(398.6, 246.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-10</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -302,11 +276,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="541.7" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="555.3" y1="80" x2="555.3" y2="345" />
-            <rect class="bar-clones" x="549.3" y="214.5" width="12" height="130.5" rx="3" />
-            <circle class="dot-views" cx="555.3" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(480.3, 134.5)">
+            <rect class="hitbox" x="487.2" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="500.9" y1="80" x2="500.9" y2="345" />
+            <rect class="bar-clones" x="494.9" y="223.9" width="12" height="121.1" rx="3" />
+            <circle class="dot-views" cx="500.9" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(425.9, 143.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-11</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -315,11 +289,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="569.0" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="582.6" y1="80" x2="582.6" y2="345" />
-            <rect class="bar-clones" x="576.6" y="304.2" width="12" height="40.8" rx="3" />
-            <circle class="dot-views" cx="582.6" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(507.6, 224.2)">
+            <rect class="hitbox" x="514.5" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="528.1" y1="80" x2="528.1" y2="345" />
+            <rect class="bar-clones" x="522.1" y="307.1" width="12" height="37.9" rx="3" />
+            <circle class="dot-views" cx="528.1" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(453.1, 227.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-12</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -328,11 +302,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="596.2" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="609.8" y1="80" x2="609.8" y2="345" />
-            <rect class="bar-clones" x="603.8" y="243.1" width="12" height="101.9" rx="3" />
-            <circle class="dot-views" cx="609.8" cy="340.9" r="4.5" />
-            <g class="tooltip" transform="translate(534.8, 163.1)">
+            <rect class="hitbox" x="541.7" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="555.3" y1="80" x2="555.3" y2="345" />
+            <rect class="bar-clones" x="549.3" y="250.4" width="12" height="94.6" rx="3" />
+            <circle class="dot-views" cx="555.3" cy="341.2" r="4.5" />
+            <g class="tooltip" transform="translate(480.3, 170.4)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-13</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">1</tspan> (1 uniq)</text>
@@ -341,11 +315,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="623.4" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="637.1" y1="80" x2="637.1" y2="345" />
-            <rect class="bar-clones" x="631.1" y="320.5" width="12" height="24.5" rx="3" />
-            <circle class="dot-views" cx="637.1" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(562.1, 240.5)">
+            <rect class="hitbox" x="569.0" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="582.6" y1="80" x2="582.6" y2="345" />
+            <rect class="bar-clones" x="576.6" y="322.3" width="12" height="22.7" rx="3" />
+            <circle class="dot-views" cx="582.6" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(507.6, 242.3)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-14</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -354,11 +328,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="650.7" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="664.3" y1="80" x2="664.3" y2="345" />
-            <rect class="bar-clones" x="658.3" y="324.6" width="12" height="20.4" rx="3" />
-            <circle class="dot-views" cx="664.3" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(589.3, 244.6)">
+            <rect class="hitbox" x="596.2" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="609.8" y1="80" x2="609.8" y2="345" />
+            <rect class="bar-clones" x="603.8" y="326.1" width="12" height="18.9" rx="3" />
+            <circle class="dot-views" cx="609.8" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(534.8, 246.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-15</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -367,11 +341,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="677.9" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="691.6" y1="80" x2="691.6" y2="345" />
-            <rect class="bar-clones" x="685.6" y="210.5" width="12" height="134.5" rx="3" />
-            <circle class="dot-views" cx="691.6" cy="336.8" r="4.5" />
-            <g class="tooltip" transform="translate(616.6, 130.5)">
+            <rect class="hitbox" x="623.4" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="637.1" y1="80" x2="637.1" y2="345" />
+            <rect class="bar-clones" x="631.1" y="220.1" width="12" height="124.9" rx="3" />
+            <circle class="dot-views" cx="637.1" cy="337.4" r="4.5" />
+            <g class="tooltip" transform="translate(562.1, 140.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-16</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">2</tspan> (2 uniq)</text>
@@ -380,11 +354,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="705.2" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="718.8" y1="80" x2="718.8" y2="345" />
-            <rect class="bar-clones" x="712.8" y="267.5" width="12" height="77.5" rx="3" />
-            <circle class="dot-views" cx="718.8" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(643.8, 187.5)">
+            <rect class="hitbox" x="650.7" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="664.3" y1="80" x2="664.3" y2="345" />
+            <rect class="bar-clones" x="658.3" y="273.1" width="12" height="71.9" rx="3" />
+            <circle class="dot-views" cx="664.3" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(589.3, 193.1)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-17</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -393,11 +367,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="732.4" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="746.0" y1="80" x2="746.0" y2="345" />
-            <rect class="bar-clones" x="740.0" y="137.1" width="12" height="207.9" rx="3" />
-            <circle class="dot-views" cx="746.0" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(671.0, 57.1)">
+            <rect class="hitbox" x="677.9" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="691.6" y1="80" x2="691.6" y2="345" />
+            <rect class="bar-clones" x="685.6" y="151.9" width="12" height="193.1" rx="3" />
+            <circle class="dot-views" cx="691.6" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(616.6, 71.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-18</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -406,11 +380,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="759.7" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="773.3" y1="80" x2="773.3" y2="345" />
-            <rect class="bar-clones" x="767.3" y="255.3" width="12" height="89.7" rx="3" />
-            <circle class="dot-views" cx="773.3" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(698.3, 175.3)">
+            <rect class="hitbox" x="705.2" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="718.8" y1="80" x2="718.8" y2="345" />
+            <rect class="bar-clones" x="712.8" y="261.7" width="12" height="83.3" rx="3" />
+            <circle class="dot-views" cx="718.8" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(643.8, 181.7)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-19</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -419,11 +393,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="786.9" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="800.5" y1="80" x2="800.5" y2="345" />
-            <rect class="bar-clones" x="794.5" y="271.6" width="12" height="73.4" rx="3" />
-            <circle class="dot-views" cx="800.5" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(725.5, 191.6)">
+            <rect class="hitbox" x="732.4" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="746.0" y1="80" x2="746.0" y2="345" />
+            <rect class="bar-clones" x="740.0" y="276.9" width="12" height="68.1" rx="3" />
+            <circle class="dot-views" cx="746.0" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(671.0, 196.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-20</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -432,11 +406,11 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="814.1" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="827.8" y1="80" x2="827.8" y2="345" />
-            <rect class="bar-clones" x="821.8" y="157.5" width="12" height="187.5" rx="3" />
-            <circle class="dot-views" cx="827.8" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(735.0, 77.5)">
+            <rect class="hitbox" x="759.7" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="773.3" y1="80" x2="773.3" y2="345" />
+            <rect class="bar-clones" x="767.3" y="170.9" width="12" height="174.1" rx="3" />
+            <circle class="dot-views" cx="773.3" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(698.3, 90.9)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-21</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
@@ -445,15 +419,41 @@
         </g>
         
         <g class="data-group">
-            <rect class="hitbox" x="841.4" y="80" width="27.2" height="265" />
-            <line class="guideline" x1="855.0" y1="80" x2="855.0" y2="345" />
-            <rect class="bar-clones" x="849.0" y="128.9" width="12" height="216.1" rx="3" />
-            <circle class="dot-views" cx="855.0" cy="345.0" r="4.5" />
-            <g class="tooltip" transform="translate(735.0, 146.9)">
+            <rect class="hitbox" x="786.9" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="800.5" y1="80" x2="800.5" y2="345" />
+            <rect class="bar-clones" x="794.5" y="144.4" width="12" height="200.6" rx="3" />
+            <circle class="dot-views" cx="800.5" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(725.5, 64.4)">
                 <rect class="tt-bg" width="150" height="68" rx="6" />
                 <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-22</text>
                 <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
                 <text class="tt-clones" x="14" y="55">■ Clones: <tspan class="tt-val">53</tspan> (18 uniq)</text>
+            </g>
+        </g>
+        
+        <g class="data-group">
+            <rect class="hitbox" x="814.1" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="827.8" y1="80" x2="827.8" y2="345" />
+            <rect class="bar-clones" x="821.8" y="133.0" width="12" height="212.0" rx="3" />
+            <circle class="dot-views" cx="827.8" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(735.0, 53.0)">
+                <rect class="tt-bg" width="150" height="68" rx="6" />
+                <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-23</text>
+                <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
+                <text class="tt-clones" x="14" y="55">■ Clones: <tspan class="tt-val">56</tspan> (25 uniq)</text>
+            </g>
+        </g>
+        
+        <g class="data-group">
+            <rect class="hitbox" x="841.4" y="80" width="27.2" height="265" />
+            <line class="guideline" x1="855.0" y1="80" x2="855.0" y2="345" />
+            <rect class="bar-clones" x="849.0" y="307.1" width="12" height="37.9" rx="3" />
+            <circle class="dot-views" cx="855.0" cy="345.0" r="4.5" />
+            <g class="tooltip" transform="translate(735.0, 227.1)">
+                <rect class="tt-bg" width="150" height="68" rx="6" />
+                <text class="tt-title" x="75.0" y="17" text-anchor="middle">2026-12-24</text>
+                <text class="tt-views" x="14" y="37">● Views: <tspan class="tt-val">0</tspan> (0 uniq)</text>
+                <text class="tt-clones" x="14" y="55">■ Clones: <tspan class="tt-val">10</tspan> (4 uniq)</text>
             </g>
         </g>
         
